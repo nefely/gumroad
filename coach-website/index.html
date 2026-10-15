@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6e9df">
+    <meta name="description" content="Stillwater — life coaching and counselling with Clara Bennett. Take a breath, then book a free 20-minute call.">
+    <title>Stillwater — Clara Bennett, Coach &amp; Counsellor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header">
+      <a class="logo" href="#top" aria-label="Stillwater home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="M5 18c3.5-3 7.5-3 11 0s7.5 3 11 0"/></svg>
+        Stillwater
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#path">Approach</a>
+        <a href="#services">Services</a>
+        <a href="#stories">Stories</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#letter">Write to me</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="bar"></span><span class="bar"></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <!-- Hero: an interactive breathing exercise -->
+      <section class="hero" id="top" data-tone="dawn">
+        <div class="hero-text">
+          <p class="eyebrow">Coaching &amp; counselling · online and in London</p>
+          <h1>Before anything else, <em>take a breath.</em></h1>
+          <p class="lead">I’m Clara. I help thoughtful, overwhelmed people slow down, untangle what matters, and take the next honest step.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#letter">Book a free 20-min call</a>
+            <a class="link-arrow" href="#path">How I work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="breath">
+          <button class="orb" type="button" aria-describedby="breath-hint">
+            <span class="orb-ring" aria-hidden="true"></span>
+            <span class="orb-ring" aria-hidden="true"></span>
+            <span class="orb-core" aria-hidden="true"></span>
+            <span class="orb-label">Tap to breathe</span>
+          </button>
+          <p class="breath-hint" id="breath-hint">A one-minute 4 · 4 · 6 breathing exercise</p>
+          <p class="breath-count" aria-live="polite"></p>
+        </div>
+
+        <svg class="hero-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 60 C 240 20, 480 100, 720 60 S 1200 20, 1440 60"/>
+          <path d="M0 80 C 240 50, 480 120, 720 80 S 1200 50, 1440 80"/>
+        </svg>
+      </section>
+
+      <!-- Floating thoughts -->
+      <section class="section thoughts" id="thoughts" data-tone="day">
+        <div class="section-head center">
+          <p class="eyebrow">What’s on your mind?</p>
+          <h2>Catch the thoughts that feel <em>familiar.</em></h2>
+          <p class="section-sub">Tap any that drift past. I’ll suggest where we might begin.</p>
+        </div>
+
+        <div class="thought-field" role="group" aria-label="Thoughts you recognise">
+          <button type="button" class="thought" data-service="clarity" aria-pressed="false" style="--x: 6%;  --y: 10%; --d: 9s">I feel stuck at work</button>
+          <button type="button" class="thought" data-service="calm" aria-pressed="false" style="--x: 52%; --y: 4%;  --d: 11s">I can’t switch off</button>
+          <button type="button" class="thought" data-service="clarity" aria-pressed="false" style="--x: 28%; --y: 34%; --d: 10s">What do I even want?</button>
+          <button type="button" class="thought" data-service="together" aria-pressed="false" style="--x: 68%; --y: 30%; --d: 12s">We keep having the same fight</button>
+          <button type="button" class="thought" data-service="calm" aria-pressed="false" style="--x: 4%;  --y: 62%; --d: 8s">I’m running on empty</button>
+          <button type="button" class="thought" data-service="clarity" aria-pressed="false" style="--x: 40%; --y: 66%; --d: 13s">There’s a big decision ahead</button>
+          <button type="button" class="thought" data-service="calm" aria-pressed="false" style="--x: 74%; --y: 64%; --d: 9.5s">Everything feels urgent</button>
+          <button type="button" class="thought" data-service="together" aria-pressed="false" style="--x: 18%; --y: 86%; --d: 10.5s">We feel like flatmates</button>
+        </div>
+
+        <div class="thought-result" aria-live="polite">
+          <p class="thought-empty">Nothing caught yet — that’s okay too.</p>
+          <p class="thought-match" hidden>You caught <strong class="caught-count">0</strong>. A gentle place to start might be <a class="match-name" href="#services"></a>.</p>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section about" id="about" data-tone="sand">
+        <div class="about-media">
+          <div class="blob">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" alt="Clara Bennett smiling warmly" loading="lazy">
+          </div>
+          <p class="note note-about">9 years in practice,<br>still learning every day ☺</p>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Hello, I’m Clara</p>
+          <h2>I’ve sat on <em>both</em> sides of the room.</h2>
+          <p>Before I became a coach, I was a burnt-out project manager who didn’t recognise herself anymore. Therapy didn’t fix me overnight — but it gave me space to hear my own voice again.</p>
+          <p>Today I combine evidence-based counselling with practical coaching. We’ll make sense of what’s happening <em>and</em> decide what to do about it, at a pace that feels safe.</p>
+          <ul class="creds">
+            <li><strong>MSc</strong> Counselling Psychology</li>
+            <li><strong>ICF</strong> Professional Certified Coach</li>
+            <li><strong>BACP</strong> Registered Member</li>
+            <li><strong>240+</strong> clients since 2016</li>
+          </ul>
+          <p class="signature">Clara Bennett</p>
+        </div>
+      </section>
+
+      <!-- Approach: a path drawn on scroll -->
+      <section class="section path" id="path" data-tone="sage">
+        <div class="section-head center">
+          <p class="eyebrow">How we’ll work together</p>
+          <h2>A gentle path, <em>with structure.</em></h2>
+        </div>
+        <div class="path-wrap">
+          <svg class="path-line" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
+            <path class="path-track" d="M200 0 C 380 120, 380 230, 200 300 S 20 480, 200 550 S 380 730, 200 800 S 60 940, 200 1000"/>
+            <path class="path-draw" pathLength="1" d="M200 0 C 380 120, 380 230, 200 300 S 20 480, 200 550 S 380 730, 200 800 S 60 940, 200 1000"/>
+          </svg>
+          <ol class="stops">
+            <li class="stop">
+              <span class="stop-num">01</span>
+              <h3>A free intro call</h3>
+              <p>20 minutes to see if we click. No pressure, no sales pitch — just a conversation.</p>
+            </li>
+            <li class="stop">
+              <span class="stop-num">02</span>
+              <h3>Drawing your map</h3>
+              <p>We explore where you are, where you want to be, and what’s quietly in the way.</p>
+            </li>
+            <li class="stop">
+              <span class="stop-num">03</span>
+              <h3>Walking it together</h3>
+              <p>Weekly or fortnightly 50-minute sessions, with small experiments in between.</p>
+            </li>
+            <li class="stop">
+              <span class="stop-num">04</span>
+              <h3>Your own compass</h3>
+              <p>We close with a toolkit you can keep using long after our work together ends.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Services as expanding tides -->
+      <section class="section services" id="services" data-tone="mist">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Services &amp; pricing</p>
+            <h2>Three ways <em>in.</em></h2>
+          </div>
+          <div class="toggle" role="group" aria-label="Pricing option">
+            <button type="button" class="toggle-option is-active" data-plan="single" aria-pressed="true">Single</button>
+            <button type="button" class="toggle-option" data-plan="package" aria-pressed="false">6 sessions <span>−15%</span></button>
+          </div>
+        </div>
+
+        <div class="tides">
+          <article class="tide is-open" id="service-clarity" data-name="Clarity Coaching" style="--tide: #d9c6a5">
+            <button class="tide-head" type="button" aria-expanded="true">
+              <span class="tide-num">I</span>
+              <span class="tide-title">Clarity</span>
+            </button>
+            <div class="tide-body">
+              <p class="tide-for">For career change, big decisions and feeling stuck.</p>
+              <ul>
+                <li>50-minute 1:1 sessions</li>
+                <li>Values &amp; strengths mapping</li>
+                <li>Written action plan after each session</li>
+              </ul>
+              <p class="price"><span class="amount" data-single="£95" data-package="£485">£95</span> <span class="per" data-single="per session" data-package="for 6 sessions">per session</span></p>
+              <a class="btn" href="#letter" data-pick="Clarity Coaching">Start with Clarity</a>
+            </div>
+          </article>
+
+          <article class="tide" id="service-calm" data-name="Calm &amp; Balance" style="--tide: #b9c9b4">
+            <button class="tide-head" type="button" aria-expanded="false">
+              <span class="tide-num">II</span>
+              <span class="tide-title">Calm &amp; Balance</span>
+            </button>
+            <div class="tide-body">
+              <p class="tide-for">For anxiety, stress, burnout and overthinking. My most chosen programme.</p>
+              <ul>
+                <li>50-minute counselling sessions</li>
+                <li>CBT &amp; ACT-based tools</li>
+                <li>Message support between sessions</li>
+              </ul>
+              <p class="price"><span class="amount" data-single="£110" data-package="£560">£110</span> <span class="per" data-single="per session" data-package="for 6 sessions">per session</span></p>
+              <a class="btn" href="#letter" data-pick="Calm &amp; Balance">Start with Calm</a>
+            </div>
+          </article>
+
+          <article class="tide" id="service-together" data-name="Together" style="--tide: #c8bfd6">
+            <button class="tide-head" type="button" aria-expanded="false">
+              <span class="tide-num">III</span>
+              <span class="tide-title">Together</span>
+            </button>
+            <div class="tide-body">
+              <p class="tide-for">For couples who want to reconnect and finally hear each other.</p>
+              <ul>
+                <li>75-minute couple sessions</li>
+                <li>Communication exercises</li>
+                <li>Shared goals workbook</li>
+              </ul>
+              <p class="price"><span class="amount" data-single="£140" data-package="£715">£140</span> <span class="per" data-single="per session" data-package="for 6 sessions">per session</span></p>
+              <a class="btn" href="#letter" data-pick="Together">Start Together</a>
+            </div>
+          </article>
+        </div>
+        <p class="services-note">Sliding-scale places available for students and key workers — just ask.</p>
+      </section>
+
+      <!-- Stories as pinned notes -->
+      <section class="section stories" id="stories" data-tone="dusk">
+        <div class="section-head center">
+          <p class="eyebrow">Client stories</p>
+          <h2>Notes left on the <em>board.</em></h2>
+        </div>
+        <div class="board">
+          <figure class="paper" style="--r: -3deg; --c: #fbf6ec">
+            <blockquote>I came in convinced I had to quit everything. I left with a plan, a calmer nervous system and — surprisingly — the same job, which I now enjoy.</blockquote>
+            <figcaption>Hannah, 34</figcaption>
+          </figure>
+          <figure class="paper" style="--r: 2deg; --c: #eef1e6">
+            <blockquote>Clara asks the questions you’ve been avoiding, but it never feels harsh. Six sessions changed how I talk to myself.</blockquote>
+            <figcaption>Daniel, founder</figcaption>
+          </figure>
+          <figure class="paper" style="--r: -1.5deg; --c: #f3ecf4">
+            <blockquote>We stopped having the same argument on repeat. That alone was worth it. We laugh again.</blockquote>
+            <figcaption>Sam &amp; Priya</figcaption>
+          </figure>
+          <figure class="paper" style="--r: 3deg; --c: #fbf0e6">
+            <blockquote>I finally moved from law to teaching. She didn’t tell me what to do — she helped me trust what I already knew.</blockquote>
+            <figcaption>Amira, teacher</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq" data-tone="dusk">
+        <div class="faq-grid">
+          <div class="section-head">
+            <p class="eyebrow">Questions</p>
+            <h2>Before you <em>reach out.</em></h2>
+            <p class="section-sub">Can’t find your answer? Just ask it in your letter below.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>What’s the difference between coaching and counselling?</summary>
+              <p>Counselling looks at what’s happening inside — feelings, patterns, the past. Coaching focuses on what you want to do next. Most clients need a bit of both, and we’ll find the right mix together.</p>
+            </details>
+            <details>
+              <summary>Do you work online?</summary>
+              <p>Yes. Around 70% of my clients meet me over secure video. In-person sessions are available in my North London practice room.</p>
+            </details>
+            <details>
+              <summary>Is everything confidential?</summary>
+              <p>Absolutely. What you share stays between us, within the BACP ethical framework. The only exception is if I believe you or someone else is at serious risk of harm.</p>
+            </details>
+            <details>
+              <summary>How many sessions will I need?</summary>
+              <p>Many people feel a real shift within six sessions. Some stay longer for deeper work. We review together regularly — you’re never locked in.</p>
+            </details>
+            <details>
+              <summary>What’s your cancellation policy?</summary>
+              <p>Free rescheduling with 48 hours’ notice. Late cancellations are charged at the full session fee.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking as a fill-in-the-blanks letter -->
+      <section class="section letter-section" id="letter" data-tone="night">
+        <div class="section-head center">
+          <p class="eyebrow">Book a free call</p>
+          <h2>Write me a <em>short letter.</em></h2>
+          <p class="section-sub">Fill in the blanks — it takes less than a minute. I reply personally within one working day.</p>
+        </div>
+
+        <form class="letter" id="letter-form" novalidate>
+          <p class="letter-date" id="letter-date"></p>
+          <p class="letter-line">Dear Clara,</p>
+          <p class="letter-line">
+            My name is
+            <label class="sr-only" for="l-name">Your name</label>
+            <input class="blank" id="l-name" name="name" type="text" placeholder="your name" autocomplete="given-name" required size="10">
+            and I’d love to talk about
+            <label class="sr-only" for="l-service">Service</label>
+            <select class="blank" id="l-service" name="service">
+              <option>finding some clarity</option>
+              <option>feeling calmer</option>
+              <option>my relationship</option>
+              <option>something else</option>
+            </select>.
+          </p>
+          <p class="letter-line">
+            A good day for me would be
+            <label class="sr-only" for="l-day">Preferred day</label>
+            <select class="blank" id="l-day" name="day"></select>,
+            ideally in the
+            <label class="sr-only" for="l-time">Time of day</label>
+            <select class="blank" id="l-time" name="time">
+              <option>morning</option>
+              <option>afternoon</option>
+              <option>evening</option>
+            </select>.
+          </p>
+          <p class="letter-line">
+            You can reach me at
+            <label class="sr-only" for="l-email">Your email</label>
+            <input class="blank blank-wide" id="l-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required size="16">.
+          </p>
+          <p class="letter-line letter-ps">
+            <label for="l-ps">P.S.</label>
+            <textarea class="blank" id="l-ps" name="ps" rows="2" placeholder="anything you’d like me to know (optional)"></textarea>
+          </p>
+          <p class="form-error" role="alert" hidden>Please add your name and a valid email so I can reply.</p>
+          <div class="letter-foot">
+            <span class="letter-sign">With warmth, <span id="sign-name">you</span></span>
+            <button class="btn" type="submit">Send my letter <span aria-hidden="true">✉</span></button>
+          </div>
+        </form>
+
+        <div class="letter-sent" hidden>
+          <div class="envelope" aria-hidden="true"></div>
+          <h3>Your letter is ready to send.</h3>
+          <p>Your email app should have opened with everything filled in. Once you send it, I’ll reply within one working day.</p>
+        </div>
+
+        <ul class="contact-strip">
+          <li><span>Email</span><a href="mailto:hello@stillwater.coach">hello@stillwater.coach</a></li>
+          <li><span>Phone</span><a href="tel:+442000000000">+44 20 0000 0000</a></li>
+          <li><span>Studio</span>12 Willow Lane, London N1</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-big">Be gentle with yourself<br>— <em>you’re doing better than you think.</em></p>
+      <div class="footer-row">
+        <a class="logo" href="#top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="M5 18c3.5-3 7.5-3 11 0s7.5 3 11 0"/></svg>
+          Stillwater
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+      <p class="crisis">Stillwater is not an emergency service. If you are in crisis or at risk, please call your local emergency number or a crisis line such as Samaritans (116 123 in the UK).</p>
+      <p class="copyright">© <span id="year"></span> Clara Bennett · Privacy policy</p>
+    </footer>
+  </body>
+</html>
